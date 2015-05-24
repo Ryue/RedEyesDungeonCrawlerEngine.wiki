@@ -18,3 +18,4 @@ Each of the letters above stands for a digit that represents specific data. Thus
 * LLL....Blocking mode (currently 000 for not blocked or 001 for blocked, thus the player can or cannot enter the cell)
 * EEE....Event number that is raised as soon as the player enters the cell
 
+Using the new maps is easy as they only need to be set to be used by calling: dungeonCrawl3DEngine.viewCurrentMap = "MyNewMapName"  (without .csv added). What is important to keep in mind here is that the upper left cell has the coordinates x 0  and y 0.
