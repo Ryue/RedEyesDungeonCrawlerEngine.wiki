@@ -76,5 +76,7 @@ For the engine to be started just add the following code below wherever you wish
 The content of the crawler can be edited with ease. The different sections below describe how each part can be edited.
 
 [[Editing maps]]
+
 [[Adding new tile images]]
+
 [[Defining new events]]
