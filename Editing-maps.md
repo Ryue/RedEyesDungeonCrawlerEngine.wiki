@@ -14,7 +14,7 @@ Each of the letters above stands for a digit that represents specific data. Thus
 * TTT....Number of the tiles
 * CCC....Max number of animations (currently 000)
 * VVV....Visibility rating (from 0-100)
-* PPP....Special effects
+* PPP....Special effects (000 for no effect, 001 for a fog like effect)
 * LLL....Blocking mode (currently 000 for not blocked or 001 for blocked, thus the player can or cannot enter the cell)
 * EEE....Event number that is raised as soon as the player enters the cell
 
