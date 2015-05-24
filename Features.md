@@ -11,9 +11,10 @@
 * Day / night cycle
 * Dynamical lightsources
 * Special effects (per map cell)
-        - Dense fog
-        - Light rain
-        - Dense rain
+
+        1. Dense fog
+        2. Light rain
+        3. Dense rain
 
 ## Known issues
 * Currently only 1 background is used by the engine
