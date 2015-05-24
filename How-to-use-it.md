@@ -1,11 +1,10 @@
+# How to use the dungeon crawler engine
 
-
-Important notes:
+## Important notes
 * The downloadable project comes with options.rpy, screens.rpy and script.rpy if you want to have your original screens options and script files after integrating the crawler into your project, make sure that these 3 files of the crawler are deleted before you integrate it into your project (as described below).     
 
 
-How to proceed:
-
+## Integration of the dungeon crawler
 1. Download the sourcecode and then unpack or copy it so that it's root lies in your game folder.
    As example if you have a game named myGame which is located in C:\games  then the root folder of the
    dungeon crawler engine should be in c:\games\myGame\game
